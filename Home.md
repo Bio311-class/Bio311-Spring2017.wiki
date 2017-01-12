@@ -2,3 +2,7 @@
 
 * [Syllabus](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Syllabus.pdf)
 * Text: Benfey, P. 2014. Quickstart Molecular Biology. CSHL Press.
+
+## Lecture notes / slides
+
+* [[Lecture 01: Introduction]]
