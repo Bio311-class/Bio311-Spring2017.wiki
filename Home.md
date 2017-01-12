@@ -1,1 +1,3 @@
-Welcome to the Bio311-Spring2017 wiki!
+# Bio 311, Spring 2017: Introduction to Systems Biology
+
+* [Syllabus]()
