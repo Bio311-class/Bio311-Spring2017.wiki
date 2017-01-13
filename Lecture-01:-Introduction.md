@@ -1,5 +1,6 @@
 ## Slides
- * [Intro lecture, part 1 (Schmid)](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Intro_01122017.key)
+ * [Intro lecture, part 1 (Schmid), Keynote version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Intro_01122017.key)
+ * [Intro lecture, part 1 (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Intro_01122017.PDF)
  * [Intro lecture, part 2 (Magwene)](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/bio311-intro-YeastMAPK.pdf)
 
 ## Links
