@@ -13,4 +13,4 @@
 
 ##Quiz next class on this lecture material. 
  * 5 questions, multiple choice
- * Estimate 10 minutes completion time
+ * Estimated completion time: 10 minutes
