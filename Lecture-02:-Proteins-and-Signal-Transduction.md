@@ -1,6 +1,6 @@
 ## Slides
  * [Protein lecture (Schmid), ppt version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Proteins_signals_Bio311_S17_github.pptx)
- * [Protein lecture (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Proteins_signals_Bio311_S17_github.pptx)
+ * [Protein lecture (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Proteins_signals_Bio311_S17_github.pdf)
 
 ## Links
  * Translation in action video (credit: Yonath group, http://www.sciencedirect.com/science/article/pii/S0092867401005463)
