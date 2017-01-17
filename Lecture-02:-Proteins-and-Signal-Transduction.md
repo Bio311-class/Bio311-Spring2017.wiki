@@ -7,7 +7,7 @@
    - https://www.youtube.com/watch?v=Jml8CFBWcDs
  * Quaternary structure example: ATPase molecular machine in action
    - https://www.youtube.com/watch?v=PjdPTY1wHdQ
- * RAS pathway video, an example of signal transduction
+ * RAS pathway video
    - https://www.youtube.com/watch?v=oDjDUUhGVsI
 
 ## Readings for next class
