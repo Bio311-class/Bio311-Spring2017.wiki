@@ -12,5 +12,5 @@
  * Read Benfey, Chap 3. Transcription.
 
 ##Quiz next class on this lecture material. 
- *5 questions, multiple choice
- *Estimate 10 minutes completion time
+ * 5 questions, multiple choice
+ * Estimate 10 minutes completion time
