@@ -6,3 +6,4 @@
 ## Lecture notes / slides
 
 * [[Lecture 01: Introduction]]
+* [[Lecture 02: Proteins and Signal Transduction]]
