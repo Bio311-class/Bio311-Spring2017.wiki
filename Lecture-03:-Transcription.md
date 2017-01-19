@@ -1,5 +1,5 @@
 ## Slides
- * [Transcription lecture (Schmid), ppt version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Transcription_github_311S17.ppt)
+ * [Transcription lecture (Schmid), ppt version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Transcription_github_311S17.pptx)
  * [Protein lecture (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Transcription_github_311S17.pdf)
 
 ## Links
