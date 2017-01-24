@@ -1,5 +1,5 @@
 ## Slides
- * [Cellular Networks lecture (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Cellular-networks_github_311S17.pdf)
+ * [Cellular Networks lecture (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Cellular-networks_github311S17.pdf)
 
 ## Links
  * Mitosis in action video 
