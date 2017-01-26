@@ -2,4 +2,4 @@
 
 * 
 
-* [Duke VM Manage)[https://vm-manage.oit.duke.edu]
+* [Duke VM Manage](https://vm-manage.oit.duke.edu)
