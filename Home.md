@@ -9,3 +9,4 @@
 * [[Lecture 02: Proteins and Signal Transduction]]
 * [[Lecture 03: Transcription]]
 * [[Lecture 04: Cellular Networks]]
+* [[Lecture 05: Network Motifs]]
