@@ -10,3 +10,4 @@
 * [[Lecture 03: Transcription]]
 * [[Lecture 04: Cellular Networks]]
 * [[Lecture 05: Network Motifs]]
+* [[Lecture 06: Transcriptomics]]
