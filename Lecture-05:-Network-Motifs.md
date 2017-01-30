@@ -3,6 +3,7 @@
 * [Lecture slides: Network motifs](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/network-motifs.pdf)
 
 * [Duke VM Manage](https://vm-manage.oit.duke.edu)
+  - Choose Docker (upper right corner) > Jupyter 
 
 * [Network Motif IPython Notebook](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/ipython-notebooks/ODE-modeling-network-motifs.ipynb) -- to be uploaded to your Jupyter instance on VM Manage
 
