@@ -1,6 +1,6 @@
 ## Bio 311, Spring 2017: Introduction to Systems Biology
 
-* [Syllabus](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Syllabus.pdf)
+* [Syllabus](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Syllabus.pdf) (updated Jan 31)
 * Text: Benfey, P. 2014. Quickstart Molecular Biology. CSHL Press.
 
 ## Lecture notes / slides
