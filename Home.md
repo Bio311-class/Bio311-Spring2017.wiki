@@ -10,4 +10,5 @@
 * [[Lecture 03: Transcription]]
 * [[Lecture 04: Cellular Networks]]
 * [[Lecture 05: Network Motifs]]
+  * [Homework: Network Motifs](https://Bio311-class.github.io/Bio311-Spring2017/network-motif-hw.html)
 * [[Lecture 06: Transcriptomics]]
