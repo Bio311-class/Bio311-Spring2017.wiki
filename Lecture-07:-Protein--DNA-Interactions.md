@@ -4,7 +4,7 @@
 
 ## Links
  * Primary literature paper Lee et al., 2002.
-   -http://science.sciencemag.org/content/298/5594/799.long
+   http://science.sciencemag.org/content/298/5594/799.long
 
 ## Readings for next class
  
