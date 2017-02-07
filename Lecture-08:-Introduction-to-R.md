@@ -6,6 +6,11 @@
 
   * Example data set: [spellman-alpha-factor-10genes.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/spellman-alpha-factor-10genes.csv) (Right-click to download).
 
+  * If time allows:
+
+    * [Introduction to R Markdown](https://bio204-class.github.io/Bio204-Fall-2016/introduction-RMarkdown.html)
+      - Also see this [R Markdown cheat sheet](http://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
+
 
 ## Accessing R/RStudio on VM-Manage
    - Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
