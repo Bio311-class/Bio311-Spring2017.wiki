@@ -2,6 +2,8 @@
 
   * [A Little R: A Socratic Approach](https://bio311-class.github.io/Bio311-Spring2017/Intro-to-R-Socratic.html)
 
+  * [Uploading data to your RStudio container](https://bio204-class.github.io/Bio204-Fall-2016/uploading-files-to-Rstudio-docker.html)
+
   * Example data set: [spellman-alpha-factor-10genes.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/spellman-alpha-factor-10genes.csv)
 
 
