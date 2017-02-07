@@ -1,3 +1,9 @@
+## In class exercises
+
+  * [A Little R: A Socratic Approach](https://bio311-class.github.io/Bio311-Spring2017/Intro-to-R-Socratic.html)
+
+  * Example data set: [spellman-alpha-factor-10genes.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/spellman-alpha-factor-10genes.csv)
+
 
 ## Accessing R/RStudio on VM-Manage
    - Point your browser to: https://vm-manage.oit.duke.edu . You'll need your NetID and password to log on.
@@ -16,7 +22,7 @@ It's convenient to have access to the OIT managed version of RStudio, but you'll
 
 2.  Install RStudio -- download the latest version of RStudio Desktop at https://www.rstudio.com and install it using your operating system's standard install mechanism.
 
-## Homework Assignment 2: Finish working on the hands-on from this class session on your own
+## Homework Assignment 2: Reading and Additional Exercises
 
   - Do your best to understand all the examples
   - Come to the next class with either a question or a cool example you cooked up yourself
