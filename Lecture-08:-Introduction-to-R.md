@@ -25,6 +25,4 @@ It's convenient to have access to the OIT managed version of RStudio, but you'll
 2.  Install RStudio -- download the latest version of RStudio Desktop at https://www.rstudio.com and install it using your operating system's standard install mechanism.
 
 ## Homework Assignment 2: Reading and Additional Exercises
-
-  - Do your best to understand all the examples
-  - Come to the next class with either a question or a cool example you cooked up yourself
+  - Read and do the exercises in [Getting Your Feet Wet with R](https://bio204-class.github.io/Bio204-Fall-2016/getting-your-feet-wet-with-R.html)
