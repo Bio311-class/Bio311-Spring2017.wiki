@@ -13,3 +13,4 @@
   * [Homework: Network Motifs](https://Bio311-class.github.io/Bio311-Spring2017/network-motif-hw.html), **Due Feb 09**
 * [[Lecture 06: Transcriptomics]]
 * [[Lecture 07: Protein DNA Interactions]]
+* [[Lecture 08: Introduction to R]]
