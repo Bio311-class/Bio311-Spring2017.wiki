@@ -14,3 +14,4 @@
 * [[Lecture 06: Transcriptomics]]
 * [[Lecture 07: Protein DNA Interactions]]
 * [[Lecture 08: Introduction to R]]
+* [[Lecture 09: Working with data frames in R]]
