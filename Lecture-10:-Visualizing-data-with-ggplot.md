@@ -7,5 +7,5 @@
 
 
 ## Reading assignments
-  * [Getting your Feet Wet with R, Part II](https://bio204-class.github.io/Bio204-Fall-2016/getting-your-feet-wet-R-part2.html)
-  * [Control Flow Statements and Vectorization in R](https://bio204-class.github.io/Bio204-Fall-2016/control-flow-in-R.html)
+  * D'haeseleer P. How does gene expression clustering work? Nat Biotechnol. 2005 
+Dec;23(12):1499-501. Review. PubMed PMID: 16333293. http://dx.doi.org/10.1038/nbt1205-1499
