@@ -18,3 +18,4 @@
 * [[Lecture 09: Working with data frames in R]]
 * [[Lecture 10: Visualizing data with ggplot]]
 * [[Lecture 11: Introduction to clustering]]
+* [[Lecture 12: Clustering, part 2]]
