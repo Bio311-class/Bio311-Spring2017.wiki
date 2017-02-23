@@ -17,6 +17,4 @@
   * [AmiGO](http://amigo.geneontology.org)
 
 
-## Hands-On
-
-* [[Installing clusterProfiler and related databases]]
+## Hands-on
