@@ -14,7 +14,7 @@
   * [GO Term Finder at SGD](http://www.yeastgenome.org/cgi-bin/GO/goTermFinder.pl) -- SLOW!
   * [GO Term Finder at Princeton](http://go.princeton.edu/cgi-bin/GOTermFinder) 
   * [g:Profiler](http://biit.cs.ut.ee/gprofiler/)
-  * 
+  * [AmiGO](http://amigo.geneontology.org)
 
 
 ## Hands-On
