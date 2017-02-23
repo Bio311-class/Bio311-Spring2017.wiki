@@ -1,8 +1,13 @@
 ## Slides
   * [Gene Ontology Slides](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/slides-gene-ontology.pdf)
 
-## Yeast functional resources
+## Yeast specific resources
   * [Saccharomyces Genome Database](http://www.yeastgenome.org)
+
+## Genomic and protein databases of broad interest
+
+  * [UniProt](http://www.uniprot.org)
+
 
 ## Web-based Gene Ontology tools
   * [GO Term Finder at SGD](http://www.yeastgenome.org/cgi-bin/GO/goTermFinder.pl) -- SLOW!
