@@ -4,8 +4,9 @@
 ## Yeast specific resources
   * [Saccharomyces Genome Database](http://www.yeastgenome.org)
 
-## Genomic and protein databases of broad interest
+## Genomic and protein sources of broad interest
 
+  * [PubMed](http://pubmed.gov)
   * [UniProt](http://www.uniprot.org)
 
 
