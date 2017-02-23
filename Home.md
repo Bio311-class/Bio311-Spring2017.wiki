@@ -19,3 +19,4 @@
 * [[Lecture 10: Visualizing data with ggplot]]
 * [[Lecture 11: Introduction to clustering]]
 * [[Lecture 12: Clustering, part 2]]
+* [[Lecture 13: Gene Ontology Analysis]]
