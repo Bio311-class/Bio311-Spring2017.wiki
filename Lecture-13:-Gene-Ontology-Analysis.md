@@ -1,5 +1,16 @@
 ## Slides
   * [Gene Ontology Slides](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/slides-gene-ontology.pdf)
 
+## Yeast functional resources
+  * [Saccharomyces Genome Database](http://www.yeastgenome.org)
+
+## Web-based Gene Ontology tools
+  * [GO Term Finder at SGD](http://www.yeastgenome.org/cgi-bin/GO/goTermFinder.pl) -- SLOW!
+  * [GO Term Finder at Princeton](http://go.princeton.edu/cgi-bin/GOTermFinder) 
+  * [g:Profiler](http://biit.cs.ut.ee/gprofiler/)
+  * 
+
+
+## Hands-On
 
 * [[Installing clusterProfiler and related databases]]
