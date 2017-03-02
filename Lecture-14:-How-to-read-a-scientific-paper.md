@@ -10,4 +10,4 @@ paper
    - https://www.youtube.com/watch?v=vi-zWoobt_Q
 
 ## Readings for next class
- * [Lee et al., 2002. Science. 298:799-804.]()
+ * [Lee et al., 2002. Science. 298:799-804.](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/Science-2002-Lee-799-804.pdf)
