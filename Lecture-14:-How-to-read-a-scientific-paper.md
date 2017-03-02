@@ -1,9 +1,9 @@
 ## Slides
- * [How to read a scientific paper (Schmid), ppt version](.pptx)
- * [How to read a scientific paper (Schmid), PDF version](.pdf)
+ * [How to read a scientific paper (Schmid), ppt version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/readapaper1_github311S17.pptx)
+ * [How to read a scientific paper (Schmid), PDF version](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/readapaper1_github311S17.pdf)
 
 ## Links
- * Spellman et al.,
+ * Spellman et al., 1998
    -
 paper
  * Regulation of transcription video (credit: Virtual Cell)
