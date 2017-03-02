@@ -22,3 +22,4 @@
 * [[Lecture 13: Gene Ontology Analysis]]
 * [[Lecture 13: Exploring a new data set]]
   * [Homework: Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/clustering-worksheet.pdf), **Due Mar 9**
+* [[Lecture 14: How to read a scientific paper]]
