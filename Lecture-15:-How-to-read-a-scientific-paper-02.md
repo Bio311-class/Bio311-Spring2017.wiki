@@ -10,4 +10,4 @@
  * Read Lee et al., and Spellman et al. papers in detail to answer reading HW assignment.
 
 ## Assignments
- * HW3 due on March 23. 
+ * HW3 due on March 23. [Assignment worksheet.()
