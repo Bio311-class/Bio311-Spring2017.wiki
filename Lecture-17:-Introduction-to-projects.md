@@ -7,5 +7,4 @@
 
 ## For next class
  * Email your group membership to all three instructors by Noon on Thursday, March 23.
-
-##Reminder: Reading HW for Lee and Spellman papers due Thursday, March 23. 
+ * Reminder: Reading HW for Lee and Spellman papers due Thursday, March 23. 
