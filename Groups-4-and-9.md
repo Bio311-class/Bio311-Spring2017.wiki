@@ -26,7 +26,7 @@ environmental changes. Mol Biol Cell. 2000 Dec;11(12):4241-57. PubMed PMID:
 
 [causton-2001-heat-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/causton-2001-heat-expression.csv)
 
-[gasch-2000-complete-dataset.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/gasch-2000-complete-dataset.csv) -- [Optional] You'll need to extract or subset the heat stress columns from this data set if you wish to use it.
+[gasch-2000-complete-dataset.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/gasch-2000-complete-dataset.txt) -- [Optional] You'll need to extract or subset the heat stress columns from this data set if you wish to use it.
 
 ## TF binding data
 
