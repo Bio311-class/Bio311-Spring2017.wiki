@@ -9,6 +9,8 @@
 
 ## Group Homework, Due 30 Mar 2017
 
+* **Sign the attendance sheet**
+
 * [Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-assignment.pdf)
 
 ## Goals for today
