@@ -8,6 +8,9 @@
 * [[Groups 5 and 10]]
 * [Group memberships](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/group_membershipBIO311S17-github.txt)
 
+## Project Goals and Expectations
+* [[Project expectations]]
+
 ## Group Homework, Due 30 Mar 2017
 
 * [Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-assignment.pdf)
