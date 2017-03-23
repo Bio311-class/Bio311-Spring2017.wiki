@@ -5,13 +5,13 @@ Ni L, Bruce C, Hart C, Leigh-Bell J, Gelperin D, Umansky L, Gerstein MB, Snyder 
 
 ## Gene expression data
 
-ni-2009-expression.csv 
+[ni-2009-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/blob/master/data/ni-2009-expression.csv)
 
 ## TF binding data
 
-ni-2009-TFbinding.csv
+[ni-2009-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/blob/master/data/ni-2009-TFbinding.csv)
 
-- value in spreadsheet provided in terms of fold-enrichment 
+- values in spreadsheet provided in terms of fold-enrichment 
 
 ##  Additional resources
 
