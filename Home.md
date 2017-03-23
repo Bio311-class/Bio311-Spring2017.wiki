@@ -26,3 +26,5 @@
 * [[Lecture 15: How to read a scientific paper 02]]
 * [[Lecture 16: Building TF network visualizations]]
 * [[Lecture 17: Introduction to projects]]
+* [[Lecture 18: Group work: Meet your data]]
+  * [Homework: Group Clustering](), **Due Mar 23**
