@@ -14,9 +14,14 @@
 ## Goals for today
 
 * Get to know your group members
+
 * Skim your focal paper(s)
   - Understand the biological problem
   - Understand the experimental design
+  - Get a sense of key analyses and main conclusions
+
+* Download and skim supplemental information associated with your focal paper(s) 
+  - Lots of additional info, especially regarding analyses, how values were reported, etc.
 
 * Acquaint yourself with your data
   - How is it organized?  How is it labeled?
