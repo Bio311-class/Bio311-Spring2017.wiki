@@ -27,4 +27,4 @@
 * [[Lecture 16: Building TF network visualizations]]
 * [[Lecture 17: Introduction to projects]]
 * [[Lecture 18: Group work: Meet your data]]
-  * [Homework: Group Clustering](), **Due Mar 30**
+  * [Homework: Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-assignment.pdf), **Due Mar 30**
