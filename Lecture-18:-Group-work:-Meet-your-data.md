@@ -7,6 +7,9 @@
 * [[Groups 4 and 9]]
 * [[Groups 5 and 10]]
 
+## Group Homework, Due 30 Mar 2017
+
+* [Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-
 
 ## Goals for today
 
