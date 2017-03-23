@@ -19,7 +19,7 @@ M, Rolfe PA, Takusagawa KT, Lander ES, Gifford DK, Fraenkel E, Young RA.
 Transcriptional regulatory code of a eukaryotic genome. Nature. 2004 Sep
 2;431(7004):99-104. PubMed PMID: 15343339; PubMed Central PMCID: PMC3006441.
 
-- harbison-2004-TFbinding-YPD.txt
-- harbison-2004-TFbinding-other.txt
+- [harbison-2004-TFbinding-YPD.txt](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/harbison-2004-TFbinding-YPD.txt)
+- [harbison-2004-TFbinding-other.txt](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/harbison-2004-TFbinding-other.txt)
 
 The Harbison data is given in terms of p-values, corresponding to probability of observing the binding interaction under the null model Harbison et al. describe. Remember, small p-values correspond to strong evidence for binding.
