@@ -10,11 +10,23 @@ Zanton SJ, Pugh BF. Changes in genomewide occupancy of core transcriptional
 regulators during heat stress. Proc Natl Acad Sci U S A. 2004 Nov
 30;101(48):16843-8. PubMed PMID: 15548603; PubMed Central PMCID: PMC534727.
 
+### [Optional] 
+
+The Gasch 2000 data set, which we analyzed a subset of, also has some heat stress time series measurements in int.
+
+Gasch AP, Spellman PT, Kao CM, Carmel-Harel O, Eisen MB, Storz G, Botstein D, 
+Brown PO. Genomic expression programs in the response of yeast cells to
+environmental changes. Mol Biol Cell. 2000 Dec;11(12):4241-57. PubMed PMID:
+11102521; PubMed Central PMCID: PMC15070.
+
+
 
 
 ## Gene expression data
 
 [causton-2001-heat-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/causton-2001-heat-expression.csv)
+
+[gasch-2000-complete-dataset.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/gasch-2000-complete-dataset.csv) -- [Optional] You'll need to extract or subset the heat stress columns from this data set if you wish to use it.
 
 ## TF binding data
 
