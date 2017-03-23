@@ -8,7 +8,11 @@ Huebert DJ, Kuan PF, Keleş S, Gasch AP. Dynamic changes in nucleosome occupancy
 
 ## TF binding data
 
-[huebert-2012-TFbinding-raw.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/huebert-2012-TFbinding-raw.csv) -- ChIP-chip coordinate data from Huebert et al.  I will posted associated gene call info shortly (by evening of 23 Mar)
+[hubert-2012-TFbinding-annotated.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/huebert-2012-TFbinding-annotated.csv) 
+- I generated this annotated file by feeding the raw data file below, which contains peak coordinate info, into an online tool called [Pavis](https://manticore.niehs.nih.gov/pavis2/annotate).  
+- Pavis parameters: `Yeast R64 genome build, 500bp upstream, 10 bp downstream, Do not use conservation`
+
+[huebert-2012-TFbinding-raw.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/huebert-2012-TFbinding-raw.csv) -- ChIP-chip coordinate data from Huebert et al.  I will post associated gene call info shortly (by evening of 23 Mar)
 
 
 ##  Additional resources
