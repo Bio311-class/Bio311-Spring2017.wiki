@@ -6,7 +6,7 @@
 * [[Groups 3 and 8]]
 * [[Groups 4 and 9]]
 * [[Groups 5 and 10]]
-* [[Group memberships]]()
+* [[Group memberships]](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/group_membershipBIO311S17-github.txt)
 
 ## Group Homework, Due 30 Mar 2017
 
