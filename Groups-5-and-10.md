@@ -1,6 +1,3 @@
-
-# Groups 5, 10
-
 ## Focal paper(s)
 
 Kuang Z, Cai L, Zhang X, Ji H, Tu BP, Boeke JD. High-temporal-resolution view 
