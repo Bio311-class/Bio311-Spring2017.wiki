@@ -17,7 +17,7 @@
 
 ## Goals for today
 
-* **Sign the attendance sheet**
+* **Sign the attendance sheet** (remember that this is part of your class participation grade!)
 
 * Get to know your group members
 
