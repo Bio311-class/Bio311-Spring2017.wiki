@@ -14,11 +14,11 @@ regulators during heat stress. Proc Natl Acad Sci U S A. 2004 Nov
 
 ## Gene expression data
 
-[causton-2001-heat-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/causton-2001-heat-expression-timepts.csv)
+[causton-2001-heat-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/causton-2001-heat-expression.csv)
 
 ## TF binding data
 
-[zanton-2004-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/zanton-2004-rnaseq-TFbinding.csv)
+[zanton-2004-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/zanton-2004-TFbinding.csv)
 
 ##  Additional resources
 
