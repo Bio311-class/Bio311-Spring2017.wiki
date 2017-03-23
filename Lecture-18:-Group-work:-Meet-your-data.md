@@ -1,0 +1,21 @@
+
+## Group Resources
+
+* [[Groups 1 and 6]]
+* [[Groups 2 and 7]]
+* [[Groups 3 and 8]]
+* [[Groups 4 and 9]]
+* [[Groups 5 and 10]]
+
+
+## Goals for today
+
+* Get to know your group members
+* Skim your focal paper(s)
+  - Understand the biological problem
+  - Understand the experimental design
+
+* Acquaint yourself with your data
+  - How is it organized?  How is it labeled?
+  - Begin to think about how you might need to restructure/relabel the data to make it maximally useful
+  - Make some simple visualizations -- e.g. expression of one or a few genes across time points or conditions
