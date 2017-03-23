@@ -13,19 +13,19 @@ temporal compartmentalization of cellular processes. Science. 2005 Nov
 
 ## Gene expression data
 
-kuang-2014-microarray-expression.csv
+[kuang-2014-microarray-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-microarray-expression.csv)
 
-- kuang-2014-microarray-expression-timepts.csv
+- [kuang-2014-microarray-expression-timepts.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-microarray-expression-timepts.csv)
 
-kuang-2014-rnaseq-expression.csv
+[kuang-2014-rnaseq-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-rnaseq-expression.csv)
 
-- kuang-2014-rnaseq-expression-timepts.csv
+- [kuang-2014-rnaseq-expression-timepts.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-rnaseq-expression-timepts.csv)
 
 ## TF binding data
 
-kuang-2014-TFbinding.csv
+[kuang-2014-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-TFbinding.csv)
 
-- kuang-etal-2014-TFbinding-timepts.csv
+- [kuang-etal-2014-TFbinding-timepts.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/kuang-2014-TFbinding-timepts.csv)
 
 ##  Additional resources
 
