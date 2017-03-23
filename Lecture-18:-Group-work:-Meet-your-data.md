@@ -11,6 +11,16 @@
 ## Project Goals and Expectations
 * [[Project expectations]]
 
+## Project Focal Questions
+* What are the functions of my TF(s)?
+  - What are the enriched functions of the genes regulated by the TF(s)?
+  - What genes are co-expressed (correlated) with my TF(s)?
+  - What genes are most affected by knockout of my TF(s) (If those data were provided)?
+
+* How do networks function?
+  - What other TFs bind to the genes my TF(s) regulate?
+  - How do genes controlled by my TF(s) respond to other stressors or conditions?
+
 ## Group Homework, Due 30 Mar 2017
 
 * [Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-assignment.pdf)
