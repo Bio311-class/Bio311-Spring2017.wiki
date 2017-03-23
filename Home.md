@@ -27,4 +27,4 @@
 * [[Lecture 16: Building TF network visualizations]]
 * [[Lecture 17: Introduction to projects]]
 * [[Lecture 18: Group work: Meet your data]]
-  * [Homework: Group Clustering](), **Due Mar 23**
+  * [Homework: Group Clustering](), **Due Mar 30**
