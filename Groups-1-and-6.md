@@ -4,11 +4,13 @@ Huebert DJ, Kuan PF, Keleş S, Gasch AP. Dynamic changes in nucleosome occupancy
 
 ## Gene expression data
 
-huebert-2012-expression.csv
+[huebert-2012-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/huebert-2012-expression.csv)
 
 ## TF binding data
 
-huebert-2012-TFbinding.csv
+[huebert-2012-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/huebert-2012-
+TFbinding-raw.csv)
+
 
 ##  Additional resources
 
