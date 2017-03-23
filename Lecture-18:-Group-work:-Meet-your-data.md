@@ -6,6 +6,7 @@
 * [[Groups 3 and 8]]
 * [[Groups 4 and 9]]
 * [[Groups 5 and 10]]
+* [[Group memberships]]()
 
 ## Group Homework, Due 30 Mar 2017
 
