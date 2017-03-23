@@ -12,11 +12,11 @@ during pseudohyphal growth. Mol Biol Cell. 2014 Sep 1;25(17):2669-76. doi:
 
 ## Gene expression data
 
-[prinz-2004-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/blob/master/data/prinz-2004-expression.csv)
+[prinz-2004-expression.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/prinz-2004-expression.csv)
 
 ## TF binding data
 
-[mayhew-2014-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/blob/master/data/mayhew-2014-TFbinding.csv)
+[mayhew-2014-TFbinding.csv](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/mayhew-2014-TFbinding.csv)
 
 NOTE: The Mayhew and Mitra TF binding data is not ChIP-chip/ChIP-seq data, but rather was generated from an alternate assay that is described in the paper.  However, like ChIP data it provides a genome-wide measure of TF binding.
 
