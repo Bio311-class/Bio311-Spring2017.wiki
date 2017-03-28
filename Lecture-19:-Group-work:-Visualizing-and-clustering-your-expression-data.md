@@ -16,6 +16,8 @@
 * Filter, restructure, and reshape your data to put it in a form appropriate for visualization and clustering. A good starting place would be to get your data into a shape that looks something like the `spellman-reformated.csv` data you worked with in earlier class sessions (perhaps with additional columns as appropriate for your data).
 
   - Here are some steps you *may* have to carry out:
+    - Create a derived data frame where you drop rows/columns that are unnecessary for your analyses
+    - Filter out any non-coding information from your expression data set
     - transpose your data frame so genes are in columns and treatments (time points) in rows
     - add a column to indicate time of observation (if working with time series)
     - remove any genes with too many missing values (NA)
