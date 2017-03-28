@@ -13,7 +13,8 @@
 
 * Review your focal paper(s) and any supplemental materials to understand how gene expression data was clustered / analyzed 
 
-* Filter, restructure, and reshape your data to put it in a form appropriate for visualization and clustering 
+* Filter, restructure, and reshape your data to put it in a form appropriate for visualization and clustering. A good starting place would be to get your data into a shape that looks something like the `spellman-reformated.csv` data you worked with in earlier class sessions (perhaps with additional columns as appropriate for your data).
+
   - Here are some steps you *may* have to carry out:
     - transpose your data frame so genes are in columns and treatments (time points) in rows
     - add a column to indicate time of observation (if working with time series)
