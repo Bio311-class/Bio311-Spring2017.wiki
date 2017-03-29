@@ -29,3 +29,6 @@
 * [[Lecture 18: Group work: Meet your data]]
   * [Homework: Group Clustering](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-clustering-assignment.pdf), **Due Mar 30**
 * [[Lecture 19: Group work: Visualizing and clustering your expression data]]
+
+## Working with data
+  * [Filtering a genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
