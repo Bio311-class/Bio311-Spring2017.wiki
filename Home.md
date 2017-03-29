@@ -32,3 +32,4 @@
 
 ## Working with data
   * [Filtering a genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
+  * [Removing genes with too many NAs](https://gist.github.com/pmagwene/2c4c293448493de3c69bdde6130afd48)
