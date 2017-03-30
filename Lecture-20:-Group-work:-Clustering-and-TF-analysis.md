@@ -13,4 +13,4 @@
 
 * Continue to work on your group clustering 
 
-* If you're clustering HW is done, start working on your TF analyses:  [Homework: Group TF](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/bio-311-group-tf-homework.pdf), (Due Apr 11)
+* If you're clustering HW is done, start working on your TF analyses:  [Homework: Group TF](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/bio-311-group-tf-homework.pdf) (Due Apr 11)
