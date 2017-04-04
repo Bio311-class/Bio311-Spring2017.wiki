@@ -31,6 +31,7 @@
 * [[Lecture 19: Group work: Visualizing and clustering your expression data]]
 * [[Lecture 20: Group work: Clustering and TF analysis]]
   * [Homework: Group TF](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/bio-311-group-tf-homework.pdf), **Due Apr 11**
+* [[Lecture 21: TF analysis]]
 
 ## Working with data in R
   * [Filtering genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
