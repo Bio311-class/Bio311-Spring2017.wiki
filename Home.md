@@ -37,4 +37,4 @@
   * [Filtering genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
   * [Removing genes with too many NAs](https://gist.github.com/pmagwene/2c4c293448493de3c69bdde6130afd48)
   * [Removing genes with zero variance and creating a "wide" data frame appropriate for calculating correlations](https://gist.github.com/pmagwene/3cadd4af4c98565da0a34a7cc5901bc7)
-  * [Time series depictions of gene expression clusters, combined with overlain mean of each cluster](https://gist.github.com/pmagwene/51e79ed29477164a758b8137889372ea)
+  * [Time series depictions of gene expression clusters, combined with overlain mean of each cluster](https://bio311-class.github.io/Bio311-Spring2017/cluster-means.html)
