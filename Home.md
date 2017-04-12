@@ -42,3 +42,5 @@
   * [Removing genes with zero variance and creating a "wide" data frame appropriate for calculating correlations](https://gist.github.com/pmagwene/3cadd4af4c98565da0a34a7cc5901bc7)
   * [Time series depictions of gene expression clusters, overlaid with the mean time series for each cluster](https://bio311-class.github.io/Bio311-Spring2017/cluster-means.html)
   * [Extracting time series information from column headers](https://bio311-class.github.io/Bio311-Spring2017/extracting-time.html)
+  * [Translating between systematic names and common gene names](https://bio311-class.github.io/Bio311-Spring2017/yeast-features.html)
+    - [SGD_features.tab](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/data/SGD_features.tab) for the above hands-on
