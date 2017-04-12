@@ -13,4 +13,4 @@
 
 * Continue to work on your group TF analyses
 
-* If you're TF analyses are done, start working on your Gene Ontology / Literature Synthesis:  [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/2017_Bio311_Assignments_LitSynth.pdf) (Due Apr 18)
+* If you're TF analyses are done, start working on your Gene Ontology / Literature Synthesis:  [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Assignments_LitSynth.pdf) (Due Apr 18)
