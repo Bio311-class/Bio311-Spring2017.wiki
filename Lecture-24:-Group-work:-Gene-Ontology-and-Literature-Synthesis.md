@@ -14,3 +14,8 @@
 * Working on your Gene Ontology / Literature Synthesis
 
 * Revisit the [Gene Function Analysis Hands-On](https://bio311-class.github.io/Bio311-Spring2017/GO-analysis-bio-311.html) for example code of how to get functional information for clusters and how to automate gProfiler analyses in R
+
+* As you work on your literature synthesis, the following resources are great places to start:
+  * [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/) 
+  * [Saccharomyces Genome Database (SGD)](http://www.yeastgenome.org) 
+  * [Genetics "YeastBook"](http://www.genetics.org/content/yeastbook) -- a series of recent review articles covering diverse aspects of yeast biology and genetics. For example, there are good reviews on heat shock and oxidative stress, hyperosmotic stress, the regulation filamentous growth (in response to nitrogen limitation), various aspects of metabolism etc.
