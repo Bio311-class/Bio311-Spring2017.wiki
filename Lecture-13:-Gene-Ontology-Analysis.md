@@ -18,4 +18,4 @@
 ## Hands-on
 
  * [Gene Function Analysis in R](https://bio311-class.github.io/Bio311-Spring2017/GO-analysis-bio-311.html)
- * [clusterProfiler GO Analysis in R](https://bio311-class.github.io/Bio311-Spring2017/clusterprofiler-GO-analysis.html) -- not currently working due to recent bugs introduced into clusterProfiler.  Will post update after I talk to the developer of clusterProfiler.
+ 
