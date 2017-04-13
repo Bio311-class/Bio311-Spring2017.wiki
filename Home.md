@@ -35,6 +35,7 @@
 * [[Lecture 22: TF analysis, cont]]
 * [[Lecture 23: Group work: TF analysis and Gene Ontology ]]
   * [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-litsynthesis-assignment.pdf), **Due Apr 18**
+* [[Lecture 24: Group work: Gene Ontology and Literature Synthesis]]
 
 ## Working with data in R
   * [Filtering genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
