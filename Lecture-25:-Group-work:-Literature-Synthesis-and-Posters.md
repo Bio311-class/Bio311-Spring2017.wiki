@@ -11,6 +11,6 @@
 
 * **Sign the attendance sheet** (remember that this is part of your class participation grade!)
 
-* Continue to work on your group literature synthesis
+* Continue to work on your group literature synthesis homework assignment (Due Apr 18).
 
 * If your literature synthesis homework is done, start working on your final poster using the examples and rubric posted on the wiki home page:  [[Poster Examples and Rubric]] (Poster draft Due Apr 21 at 5pm)
