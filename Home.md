@@ -6,8 +6,8 @@
 
 ## Final posters
 
-* [[Examples]]
-* [Template and specifications]
+* [[Examples and rubric]]
+* Posters are due at 5pm Friday, April 21 by email to all three instructors.
 
 ## Lecture notes / slides
 
