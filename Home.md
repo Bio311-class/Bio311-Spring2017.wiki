@@ -4,7 +4,7 @@
 * Text: Benfey, P. 2014. Quickstart Molecular Biology. CSHL Press.
 * [[R Resources]]
 
-##Final posters
+## Final posters
 
 * [[Examples]]
 * [Template and specifications]
