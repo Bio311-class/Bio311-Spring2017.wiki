@@ -1,7 +1,7 @@
 ## Example posters
 These posters are meant to give you an idea of expected content and format of the poster. The first two examples are from previous years of the class. The third example is from a conference presentation from Dr. Schmid's lab. All names have been removed for anonymity. Keep the content confidential.
 
-Please use these posters as examples of appropriate font size, how to divide your poster into sections, and how to present your results clearly. 
+Please use these posters as examples of appropriate font size, how to divide your poster into sections, and how to present your results clearly. Templates from the company PhD Posters are also given as a guide.
 
 Posters should be 3' x 3' in size and submitted as a PDF file to all three instructors
 
