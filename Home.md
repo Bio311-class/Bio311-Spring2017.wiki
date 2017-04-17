@@ -7,7 +7,7 @@
 ## Final posters
 
 * [[Poster Examples and Rubric]]
-* Posters are due at 5pm Friday, April 21 by email to all three instructors.
+* Draft posters are **due at 5pm Friday, April 21** by email to all three instructors.
 
 ## Lecture notes / slides
 
