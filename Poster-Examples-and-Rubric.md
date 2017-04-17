@@ -9,3 +9,4 @@ Posters should be 3' x 3' in size and submitted as a PDF file to all three instr
 * [Example poster 2](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter2.pdf)
 * [Example poster 3](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter3.pdf)
 * [Poster rubric](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/BIO311Poster_presentation_rubric2017.docx)
+* [Poster templates](https://phdposters.com/templates.php)
