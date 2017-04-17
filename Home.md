@@ -39,7 +39,7 @@
 * [[Lecture 21: TF analysis]]
 * [[Lecture 22: TF analysis, cont]]
 * [[Lecture 23: Group work: TF analysis and Gene Ontology ]]
-  * [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/homeworks/group-litsynthesis-assignment.pdf), **Due Apr 18**
+  * [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Assignments_LitSynth.pdf), **Due Apr 18**
 * [[Lecture 24: Group work: Gene Ontology and Literature Synthesis]]
 
 ## Working with data in R
