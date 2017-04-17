@@ -5,5 +5,5 @@ Please use these posters as examples of appropriate font size, how to divide you
 
 * [Example poster 1](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter1.pdf)
 * [Example poster 2](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter2.pdf)
-* [Example poster 3]()
+* [Example poster 3](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter3.pdf)
 * [Poster rubric]
