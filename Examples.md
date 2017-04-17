@@ -1,2 +1,2 @@
-* [Example poster 1]()
-* [Example poster 2]()
+* [Example poster 1](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter1.pdf)
+* [Example poster 2](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter2.pdf)
