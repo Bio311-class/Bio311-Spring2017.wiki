@@ -42,7 +42,7 @@
   * [Homework: Group Literature Synthesis](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/2017_Bio311_Assignments_LitSynth.pdf), **Due Apr 18**
 * [[Lecture 24: Group work: Gene Ontology and Literature Synthesis]]
 * [[Lecture 25: Group work: Literature Synthesis and Posters]]
-* [[Lecture 26: Group work: Posters]]
+* [[Lecture 26: Group work: Posters]] **Draft posters Due TOMORROW Apr 21 at 5pm**.
 
 ## Working with data in R
   * [Filtering genes by variance](https://gist.github.com/pmagwene/7110efa18679bd45ee0433001d20b741)
