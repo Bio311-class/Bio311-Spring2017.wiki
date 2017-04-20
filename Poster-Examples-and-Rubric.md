@@ -3,7 +3,7 @@ These posters are meant to give you an idea of expected content and format of th
 
 Please use these posters as examples of appropriate font size, how to divide your poster into sections, and how to present your results clearly. Templates from the company PhD Posters are also given as a guide.
 
-Posters should be 3' x 3' in size and submitted as a PDF file to all three instructors
+Posters should be 3' x 3' in size and submitted as a PDF file to all three instructors. Font at least 18 point.
 
 * [Example poster 1](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter1.pdf)
 * [Example poster 2](https://github.com/Bio311-class/Bio311-Spring2017/raw/master/exampleposter2.pdf)
