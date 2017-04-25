@@ -44,6 +44,7 @@
 * [[Lecture 25: Group work: Literature Synthesis and Posters]]
 * [[Lecture 26: Group work: Posters]] **DRAFT POSTERS DUE TOMORROW Apr 21 at 5pm**.
 * [[Lecture 27: Poster draft feedback]]
+  * **Final posters due by May 1, 10:00am**
   * **Poster session during our final exam period: May 4, 9:00am - Noon**
   * [Record your pizza preference](https://goo.gl/forms/Ce4ySpArjjjSfRwZ2) for the poster session on May 4
 
